@@ -1,0 +1,30 @@
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem;
+}
+
+.service-card {
+    background: rgba(26, 11, 46, 0.72);
+    border: 1px solid rgba(196, 113, 237, 0.25);
+    border-radius: 18px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.service-title {
+    color: #f5e7ff;
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.service-desc {
+    color: #f5e7ff;
+    line-height: 1.65;
+}
+
+@media (max-width: 980px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,202 @@
+/* ===== Projects Page - Specific Styles ===== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 2rem auto;
+}
+
+/* ===== Project Card ===== */
+.project-card {
+    background: rgba(26, 11, 46, 0.6);
+    border: 1px solid rgba(196, 113, 237, 0.25);
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(196, 113, 237, 0.6);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 30px rgba(196, 113, 237, 0.15);
+}
+
+/* ===== Project Image ===== */
+.project-img-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: rgba(10, 0, 21, 0.7);
+    border-bottom: 1px solid rgba(196, 113, 237, 0.2);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    position: absolute;
+    top: 0; left: 0;
+}
+
+.project-preview {
+    padding: 1.5rem;
+}
+
+.project-preview-dark {
+    background:
+        radial-gradient(circle at top right, rgba(196, 113, 237, 0.35), transparent 36%),
+        linear-gradient(135deg, #12071f, #2a143f 55%, #0f1124);
+}
+
+.project-preview-violet {
+    background:
+        radial-gradient(circle at top left, rgba(246, 79, 89, 0.28), transparent 34%),
+        linear-gradient(135deg, #200f2f, #3b1958 58%, #101224);
+}
+
+.project-preview-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.35rem;
+}
+
+.project-preview-kicker {
+    color: #d49df0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.project-preview-title {
+    color: #ffffff;
+    font-size: 2rem;
+    line-height: 1;
+    margin: 0;
+}
+
+.project-preview-subtitle {
+    color: #efe3fb;
+    font-size: 0.98rem;
+    line-height: 1.5;
+    margin: 0;
+    max-width: 22rem;
+}
+
+.project-card-featured .project-body {
+    padding-top: 1.35rem;
+}
+
+.project-card:hover .project-img {
+    transform: scale(1.04);
+}
+
+/* ===== Project Body ===== */
+.project-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
+}
+
+.project-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.project-desc {
+    color: #cfc5dc;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+}
+
+/* ===== Tech Tags ===== */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    background: rgba(196, 113, 237, 0.12);
+    border: 1px solid rgba(196, 113, 237, 0.35);
+    color: #d49df0;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.25rem 0.7rem;
+    border-radius: 20px;
+}
+
+/* ===== Project Links ===== */
+.project-links {
+    display: flex;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+    margin-top: 0.3rem;
+}
+
+.project-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 1.1rem;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.btn-github {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #e2d9f3;
+}
+
+.btn-github:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+}
+
+.btn-live {
+    background: rgba(196, 113, 237, 0.12);
+    border: 1px solid rgba(196, 113, 237, 0.4);
+    color: #d49df0;
+}
+
+.btn-live:hover {
+    background: rgba(196, 113, 237, 0.25);
+    border-color: rgba(196, 113, 237, 0.7);
+    color: #ffffff;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
